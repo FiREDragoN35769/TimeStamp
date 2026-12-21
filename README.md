@@ -10,9 +10,7 @@ A simple phone-friendly work time calculator.
 - Handles shifts that cross midnight
 
 ## App icon
-- `www/icons/icon-192.png` - app icon (192x192) used by the web manifest
-- `www/icons/apple-touch-icon.png` - home screen icon for iOS (180x180)
-- `www/icons/favicon.png` - browser tab icon (48x48)
+- `www/icons/favicon.png` - app icon (48x48)
 - `www/manifest.webmanifest` - tells the browser which icon to use
 
 ## Run it
