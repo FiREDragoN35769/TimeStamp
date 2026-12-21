@@ -1,0 +1,11 @@
+{
+  "name": "Time Stamp",
+  "short_name": "Time Stamp",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#06101b",
+  "theme_color": "#07111f",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" }
+  ]
+}
