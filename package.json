@@ -3,8 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "sync:android": "npx cap sync android",
-    "build:android": "npm run sync:android && cd android && ./gradlew assembleDebug"
+    "sync:android": "npx cap sync android && node scripts/install-android-icon.mjs",
+    "build:android": "npm run sync:android && cd android && ./gradlew assembleDebug",
+    "android:icon": "node scripts/install-android-icon.mjs"
   },
   "dependencies": {
     "@capacitor/android": "6.2.1",
